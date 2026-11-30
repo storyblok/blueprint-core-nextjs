@@ -9,7 +9,8 @@
 		"lint": "eslint ."
 	},
 	"dependencies": {
-		"@storyblok/react": "^7.5.2",
+		"@storyblok/api-client": "^0.14.0",
+		"@storyblok/react": "^8.0.0",
 		"next": "^16.4.5",
 		"react": "^19.3.0",
 		"react-dom": "^19.3.0"
